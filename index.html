@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vanilla JS Calculator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script defer src="script.js"></script> 
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <div class="w-full max-w-sm bg-gray-900 rounded-xl shadow-2xl p-6">
+        
+        <div class="bg-gray-800 text-right p-4 rounded-lg mb-4 h-24 overflow-hidden">
+            <div id="previous-operand" class="text-gray-400 text-xl h-8"></div>
+            <div id="current-operand" class="text-white text-5xl font-light h-14">0</div>
+        </div>
+
+        <div class="grid grid-cols-4 gap-3" id="calculator-buttons">
+            
+            <button class="col-span-2 bg-red-600 hover:bg-red-700 text-white p-4 rounded-lg text-2xl" data-all-clear>AC</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-delete>DEL</button>
+            <button class="bg-orange-500 hover:bg-orange-600 text-white p-4 rounded-lg text-2xl" data-operation>÷</button>
+            
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>7</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>8</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>9</button>
+            <button class="bg-orange-500 hover:bg-orange-600 text-white p-4 rounded-lg text-2xl" data-operation>×</button>
+            
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>4</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>5</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>6</button>
+            <button class="bg-orange-500 hover:bg-orange-600 text-white p-4 rounded-lg text-2xl" data-operation>-</button>
+
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>1</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>2</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>3</button>
+            <button class="bg-orange-500 hover:bg-orange-600 text-white p-4 rounded-lg text-2xl" data-operation>+</button>
+
+            <button class="col-span-2 bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>0</button>
+            <button class="bg-gray-700 hover:bg-gray-600 text-white p-4 rounded-lg text-2xl" data-number>.</button>
+            <button class="bg-green-600 hover:bg-green-700 text-white p-4 rounded-lg text-2xl" data-equals>=</button>
+
+        </div>
+    </div>
+
+</body>
+</html>
